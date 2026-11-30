@@ -1,0 +1,44 @@
+# Power BI temporary, backup and auto-recovery files
+*.pbix.tmp
+~$*.pbix
+AutoRecovery*
+*.pbit.tmp
+AnalysisServicesWorkspaces/
+
+# Office and editor locks
+~$*
+*.lock
+
+# Raw data files (excluding sanitized sample in data_sample/)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+*.zip
+*.7z
+*.rar
+*.tar.gz
+!data_sample/sample_data.csv
+
+# Video, audio, and large presentation binaries
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.mkv
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Development & Environment artifacts
+.env
+.env.*
+*.log
+*.tmp
+.vscode/
+.idea/
