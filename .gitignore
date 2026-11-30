@@ -27,6 +27,7 @@ AnalysisServicesWorkspaces/
 *.mov
 *.wmv
 *.mkv
+!screenshots/paisabazaar_demo.mp4
 
 # OS files
 Thumbs.db

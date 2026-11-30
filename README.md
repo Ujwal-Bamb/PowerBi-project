@@ -4,15 +4,26 @@ A production-grade retail banking business intelligence and credit risk analytic
 
 ---
 
+## Interactive Slicer Demo
+
+![Paisabazaar Interactive Dashboard Demo](screenshots/paisabazaar_demo.gif)
+
+*Figure 1: Interactive filtering across Credit Score categories and Age Groups, demonstrating live KPI and visual recalculation.*
+
+> [!NOTE]
+> A full-resolution MP4 recording of this walkthrough is available at [`screenshots/paisabazaar_demo.mp4`](screenshots/paisabazaar_demo.mp4).
+
+---
+
 ## Dashboard Overview
 
 ![Paisabazaar Banking Fraud Risk Dashboard](screenshots/02_dashboard_canvas_view.png)
 
-*Figure 1: Paisabazaar Banking Fraud Risk Dashboard report canvas view.*
+*Figure 2: Paisabazaar Banking Fraud Risk Dashboard report canvas view.*
 
 ![Power BI Desktop Application View](screenshots/01_dashboard_full_view.png)
 
-*Figure 2: Complete Power BI Desktop application workspace view.*
+*Figure 3: Complete Power BI Desktop application workspace view.*
 
 ---
 
@@ -100,7 +111,9 @@ Data transformation is handled upstream in Power Query M:
 ├── README.md                           # Project technical overview and dashboard documentation
 ├── screenshots/
 │   ├── 01_dashboard_full_view.png      # Power BI Desktop interface and canvas layout
-│   └── 02_dashboard_canvas_view.png    # Report canvas view showing all charts and KPIs
+│   ├── 02_dashboard_canvas_view.png    # Report canvas view showing all charts and KPIs
+│   ├── paisabazaar_demo.gif            # Lightweight animated walkthrough preview
+│   └── paisabazaar_demo.mp4            # Full-resolution interactive demo video (16.0s, H.264)
 ├── docs/
 │   ├── data_model_and_dax.md           # Full DAX measure catalogue and calculation logic
 │   └── power_query_etl.md              # Complete Power Query M transformation code
